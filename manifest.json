@@ -1,0 +1,91 @@
+{
+  "name": "BENKAT NEGOCE - Solutions informatiques & bureautiques",
+  "short_name": "BENKAT",
+  "description": "Votre partenaire pour les fournitures de bureau, matériel informatique et solutions bureautiques au Maroc",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e3a8a",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "fr",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/uploads/ChatGPT Image 15 avr. 2026, 13_49_36.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/uploads/ChatGPT Image 15 avr. 2026, 13_49_36.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/uploads/ChatGPT Image 15 avr. 2026, 13_49_36.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/uploads/ChatGPT Image 15 avr. 2026, 13_49_36.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/uploads/ChatGPT Image 15 avr. 2026, 13_49_36.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/uploads/ChatGPT Image 15 avr. 2026, 13_49_36.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/uploads/ChatGPT Image 15 avr. 2026, 13_49_36.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/uploads/ChatGPT Image 15 avr. 2026, 13_49_36.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["shopping", "business"],
+  "screenshots": [
+    {
+      "src": "/uploads/14.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Page d'accueil BENKAT NEGOCE"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Catalogue",
+      "short_name": "Catalogue",
+      "description": "Voir tous nos produits",
+      "url": "/catalog",
+      "icons": [{ "src": "/uploads/ChatGPT Image 15 avr. 2026, 13_49_36.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Panier",
+      "short_name": "Panier",
+      "description": "Voir votre panier",
+      "url": "/cart",
+      "icons": [{ "src": "/uploads/ChatGPT Image 15 avr. 2026, 13_49_36.png", "sizes": "96x96" }]
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false
+}
